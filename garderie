@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les Petits Démons - Garderie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Les Petits Démons</h1>
+    <p>Une garderie accueillante et adaptée à tous les enfants</p>
+</header>
+
+<nav>
+    <a href="#apropos">À propos</a>
+    <a href="#departements">Départements</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="apropos">
+    <h2>À propos de notre garderie</h2>
+    <p>Notre garderie offre un environnement chaleureux et sécurisé où chaque enfant peut s'épanouir à son rythme. Nous travaillons main dans la main avec les parents pour répondre aux besoins uniques de chaque enfant et favoriser leur développement physique, mental et social.</p>
+</section>
+
+<section id="departements">
+    <h2>Nos départements</h2>
+    <div class="departements">
+        <div class="departement">
+            <h3>Département général</h3>
+            <p>Pour tous les enfants, avec des activités éducatives et ludiques adaptées à leur âge.</p>
+        </div>
+        <div class="departement">
+            <h3>Handicap physique</h3>
+            <p>Activités et encadrement adaptés pour les enfants ayant des besoins physiques spécifiques.</p>
+        </div>
+        <div class="departement">
+            <h3>Handicap mental</h3>
+            <p>Accompagnement individualisé pour favoriser l’apprentissage et le développement social des enfants.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contactez-nous</h2>
+    <p>Pour plus d'informations, appelez-nous au <strong>555-123-456</strong> ou écrivez à <a href="mailto:contact@lpd-garderie.com">contact@lpd-garderie.com</a>.</p>
+</section>
+
+<footer>
+    <p>© 2025 Les Petits Démons - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fdf6f0;
+    color: #333;
+}
+header {
+    background-color: #ffb347;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+nav {
+    background-color: #ffcc80;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+}
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+h2 {
+    color: #ff7f50;
+}
+.departements {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.departement {
+    flex: 1 1 300px;
+    background-color: #fff0e1;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+}
+footer {
+    background-color: #ffb347;
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+.contact a {
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+}
